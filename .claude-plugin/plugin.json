@@ -1,0 +1,12 @@
+{
+  "name": "hookproof",
+  "description": "Evidence-led hooks, retention systems, and qualified-conversion experiments for AI agents.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Crescade"
+  },
+  "homepage": "https://crescade.com/hooks",
+  "repository": "https://github.com/napstergold/hookproof",
+  "license": "MIT",
+  "skills": "./skills"
+}

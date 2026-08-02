@@ -1,0 +1,38 @@
+{
+  "name": "hookproof",
+  "version": "1.0.0",
+  "description": "Evidence-led hooks, retention systems, and qualified-conversion experiments for AI agents.",
+  "author": {
+    "name": "Crescade",
+    "url": "https://crescade.com"
+  },
+  "homepage": "https://crescade.com/hooks",
+  "repository": "https://github.com/napstergold/hookproof",
+  "license": "MIT",
+  "keywords": [
+    "hooks",
+    "marketing",
+    "content",
+    "retention",
+    "agent-skills"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "HookProof",
+    "shortDescription": "Evidence-led hooks that repay the click.",
+    "longDescription": "Find stronger angles, build structurally different hooks, align every promise with proof, and learn from qualified actions instead of vanity metrics.",
+    "developerName": "Crescade",
+    "category": "Marketing",
+    "capabilities": [
+      "Analyze",
+      "Write"
+    ],
+    "websiteURL": "https://crescade.com/hooks",
+    "brandColor": "#0B5E3B",
+    "defaultPrompt": [
+      "Turn this source into three evidence-led hooks.",
+      "Audit this opening for promise drift and weak proof.",
+      "Build a hook experiment around qualified actions."
+    ]
+  }
+}

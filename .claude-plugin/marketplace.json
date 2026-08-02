@@ -1,0 +1,19 @@
+{
+  "name": "hookproof",
+  "owner": {
+    "name": "Crescade",
+    "url": "https://crescade.com"
+  },
+  "metadata": {
+    "description": "Evidence-led hook and retention systems for Claude Code and AI agents.",
+    "version": "1.0.0",
+    "repository": "https://github.com/napstergold/hookproof"
+  },
+  "plugins": [
+    {
+      "name": "hookproof",
+      "description": "Mine evidence-backed angles, build diverse hooks, align multimodal promises, and test for qualified conversion.",
+      "source": "./"
+    }
+  ]
+}

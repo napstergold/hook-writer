@@ -1,0 +1,21 @@
+<svg width="1200" height="360" viewBox="0 0 1200 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="360" rx="24" fill="#F4F4EF"/>
+  <path d="M0 72H1200M0 144H1200M0 216H1200M0 288H1200M72 0V360M144 0V360M216 0V360M288 0V360M360 0V360M432 0V360M504 0V360M576 0V360M648 0V360M720 0V360M792 0V360M864 0V360M936 0V360M1008 0V360M1080 0V360M1152 0V360" stroke="#191E1B" stroke-opacity="0.055"/>
+  <rect x="56" y="48" width="1088" height="264" rx="18" fill="white" stroke="#191E1B" stroke-opacity="0.14"/>
+  <circle cx="104" cy="94" r="8" fill="#85C093"/>
+  <text x="128" y="101" fill="#0B5E3B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="17" letter-spacing="3">EVIDENCE-LED CONTENT SYSTEM</text>
+  <text x="96" y="196" fill="#191E1B" font-family="Inter, Arial, sans-serif" font-size="72" font-weight="700" letter-spacing="-4">HookProof</text>
+  <text x="98" y="238" fill="#191E1B" fill-opacity="0.64" font-family="Inter, Arial, sans-serif" font-size="22">Attention that repays the click.</text>
+  <path d="M654 172H1060" stroke="#191E1B" stroke-opacity="0.18" stroke-width="2"/>
+  <circle cx="654" cy="172" r="12" fill="#85C093" stroke="#0B5E3B" stroke-width="2"/>
+  <circle cx="755" cy="172" r="12" fill="#85C093" stroke="#0B5E3B" stroke-width="2"/>
+  <circle cx="857" cy="172" r="12" fill="#85C093" stroke="#0B5E3B" stroke-width="2"/>
+  <circle cx="958" cy="172" r="12" fill="#85C093" stroke="#0B5E3B" stroke-width="2"/>
+  <circle cx="1060" cy="172" r="12" fill="#151815"/>
+  <path d="M648 172L652 176L660 167M749 172L753 176L761 167M851 172L855 176L863 167M952 172L956 176L964 167" stroke="#0B3D26" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="626" y="213" fill="#191E1B" fill-opacity="0.64" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">ANGLE</text>
+  <text x="726" y="213" fill="#191E1B" fill-opacity="0.64" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">HOOK</text>
+  <text x="836" y="213" fill="#191E1B" fill-opacity="0.64" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">PROOF</text>
+  <text x="931" y="213" fill="#191E1B" fill-opacity="0.64" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">PAYOFF</text>
+  <text x="1034" y="213" fill="#191E1B" fill-opacity="0.64" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">ACTION</text>
+</svg>
