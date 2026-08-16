@@ -1,6 +1,0 @@
-interface:
-  display_name: "HookProof"
-  short_description: "Evidence-led hooks that repay the click"
-  default_prompt: "Use $write-high-retention-social-content to find the strongest provable angle, build structurally different hooks, and optimize for qualified action."
-policy:
-  allow_implicit_invocation: true

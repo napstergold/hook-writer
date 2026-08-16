@@ -3,9 +3,9 @@
   <path d="M0 72H1200M0 144H1200M0 216H1200M0 288H1200M72 0V360M144 0V360M216 0V360M288 0V360M360 0V360M432 0V360M504 0V360M576 0V360M648 0V360M720 0V360M792 0V360M864 0V360M936 0V360M1008 0V360M1080 0V360M1152 0V360" stroke="#191E1B" stroke-opacity="0.055"/>
   <rect x="56" y="48" width="1088" height="264" rx="18" fill="white" stroke="#191E1B" stroke-opacity="0.14"/>
   <circle cx="104" cy="94" r="8" fill="#85C093"/>
-  <text x="128" y="101" fill="#0B5E3B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="17" letter-spacing="3">EVIDENCE-LED CONTENT SYSTEM</text>
-  <text x="96" y="196" fill="#191E1B" font-family="Inter, Arial, sans-serif" font-size="72" font-weight="700" letter-spacing="-4">HookProof</text>
-  <text x="98" y="238" fill="#191E1B" fill-opacity="0.64" font-family="Inter, Arial, sans-serif" font-size="22">Attention that repays the click.</text>
+  <text x="128" y="101" fill="#0B5E3B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="17" letter-spacing="3">OPEN-SOURCE AGENT SKILL</text>
+  <text x="96" y="196" fill="#191E1B" font-family="Inter, Arial, sans-serif" font-size="72" font-weight="700" letter-spacing="-4">Hook Writer</text>
+  <text x="98" y="238" fill="#191E1B" fill-opacity="0.64" font-family="Inter, Arial, sans-serif" font-size="22">Write hooks people want to keep reading.</text>
   <path d="M654 172H1060" stroke="#191E1B" stroke-opacity="0.18" stroke-width="2"/>
   <circle cx="654" cy="172" r="12" fill="#85C093" stroke="#0B5E3B" stroke-width="2"/>
   <circle cx="755" cy="172" r="12" fill="#85C093" stroke="#0B5E3B" stroke-width="2"/>

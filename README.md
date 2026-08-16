@@ -1,7 +1,7 @@
 <div align="center">
-  <img src=".github/assets/hookproof.svg" alt="HookProof: attention that repays the click" width="100%" />
+  <img src=".github/assets/hook-writer.svg" alt="Hook Writer: write hooks people want to keep reading" width="100%" />
 
-  <p><strong>Evidence-led hooks for Claude Code, Codex, and any agent that supports the Agent Skills format.</strong></p>
+  <p><strong>Write better hooks with Claude Code, Codex, and any agent that supports Agent Skills.</strong></p>
 
   <p>
     <a href="https://github.com/napstergold/hookproof/actions/workflows/test.yml"><img src="https://github.com/napstergold/hookproof/actions/workflows/test.yml/badge.svg" alt="Tests" /></a>
@@ -9,31 +9,26 @@
     <a href="https://agentskills.io"><img src="https://img.shields.io/badge/Agent%20Skills-compatible-85C093.svg" alt="Agent Skills compatible" /></a>
   </p>
 
-  <p><a href="https://crescade.com/hooks">Website</a> · <a href="#install">Install</a> · <a href="#what-it-does">How it works</a> · <a href="CONTRIBUTING.md">Contribute</a></p>
+  <p><a href="https://crescade.com/hooks">See examples</a> · <a href="#install">Install</a> · <a href="#use-it">Use it</a> · <a href="CONTRIBUTING.md">Contribute</a></p>
 </div>
 
-## Attention is only useful when the right person keeps going
+## Turn a rough idea into a hook worth reading
 
-HookProof treats a hook as the first link in a promise chain:
+Give Hook Writer an interview, transcript, draft, campaign, or half-formed idea. It finds the strongest angle, writes hooks that fit the platform, and makes sure the rest of the content delivers what the opening promised.
 
-```text
-packaging -> opening -> first proof -> body -> payoff -> action
-```
+Use it for social posts, short videos, YouTube, carousels, ads, thumbnails, landing pages, and founder content.
 
-The skill mines angles before wording, separates observed facts from inference, creates structurally different candidates, and checks whether the body and offer repay the opening. It optimizes for qualified action, not retention or click-through rate in isolation.
+## Before → after
 
-## What it does
+**Before**
 
-| Layer | What HookProof checks |
-| --- | --- |
-| Angle | Is the underlying idea worth attention? |
-| Hook Genome | Do candidates differ by driver, disclosure, proof, and modality? |
-| SCOPE+ | Is the hook specific, consequential, easy to process, and supported? |
-| Promise chain | Do packaging, opening, proof, payoff, and action agree? |
-| Format | Does the asset work natively as video, text, carousel, visual, or ad? |
-| Learning | Did the test improve qualified action or only a vanity metric? |
+> Something big is happening in AI, and almost nobody has noticed.
 
-It supports short-form and long-form video, LinkedIn and X posts, threads, carousels, thumbnails, first frames, static visuals, UGC, founder content, and paid social.
+**After**
+
+> We replaced three manual research steps with one agent workflow. The surprising part was which step still needed a human.
+
+The rewrite names the subject, shows the value, and creates a real reason to continue—without fake suspense.
 
 ## Install
 
@@ -43,71 +38,50 @@ It supports short-form and long-form video, LinkedIn and X posts, threads, carou
 npx skills add napstergold/hookproof
 ```
 
-The CLI detects compatible agents and installs the skill in the right location.
-
 ### Claude Code plugin
 
 ```text
 /plugin marketplace add napstergold/hookproof
-/plugin install hookproof
+/plugin install hook-writer
 ```
 
 ### Clone and copy
 
 ```bash
 git clone https://github.com/napstergold/hookproof.git
-cp -R hookproof/skills/write-high-retention-social-content .agents/skills/
+cp -R hookproof/skills/write-better-hooks .agents/skills/
 ```
 
 ## Use it
 
-Invoke the skill directly or ask for the outcome in plain language:
-
 ```text
-Use $write-high-retention-social-content to turn this interview into a LinkedIn post.
+Use $write-better-hooks to turn this interview into a LinkedIn post.
 
-Create three Reel openings that use different proof and disclosure structures.
+Write five Reel openings from this transcript and recommend the strongest one.
 
-Audit this title, thumbnail, and cold open for promise drift.
+Improve this headline without using clickbait.
 
-Diagnose why the highest-retention video produced the fewest qualified trials.
+Audit this title, thumbnail, and opening. Tell me where the promise breaks.
 ```
 
-The skill chooses the lightest useful operating mode: Rapid, Studio, Packaging, Diagnosis, Repurpose, or Experiment.
+## What you get
 
-## Deterministic tools
+- the strongest publishable hook first;
+- genuinely different alternatives—not synonym swaps;
+- hooks rebuilt for each platform;
+- a check that the body and CTA deliver on the opening;
+- warnings for claims that need proof;
+- optional testing and performance-analysis tools.
 
-HookProof includes small Python tools with no third-party dependencies:
+## Built for real marketing work
 
-```bash
-python scripts/score_hook.py --help
-python scripts/validate_copy.py draft.txt
-python scripts/audit_hook_slate.py slate.json
-python scripts/calculate_ab_sample_size.py --help
-python scripts/analyze_performance.py performance.csv
-python scripts/validate_package.py .
-```
-
-Run them from `skills/write-high-retention-social-content/`.
-
-## Included files
-
-- a 312-line core skill with progressive references for each format;
-- Hook Genome and SCOPE+ scoring guidance;
-- hook, visual, voice, and experiment brief templates;
-- a performance-memory CSV schema;
-- 12 behavioral eval cases and a hard-failure rubric;
-- 44 unit and structural tests.
-
-## Test
+Hook Writer includes 12 behavioral evals, 44 tests, reusable briefs, and small Python tools for scoring hooks and analyzing experiments. It sends no telemetry, needs no API keys, and uses only the Python standard library.
 
 ```bash
-cd skills/write-high-retention-social-content
+cd skills/write-better-hooks
 python3 -m unittest discover -s tests -v
 python3 scripts/validate_package.py .
 ```
-
-HookProof does not send telemetry, require API keys, or make network requests. The bundled tools use the Python standard library.
 
 ## License
 

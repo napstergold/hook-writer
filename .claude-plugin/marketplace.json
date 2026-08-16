@@ -1,18 +1,18 @@
 {
-  "name": "hookproof",
+  "name": "hook-writer",
   "owner": {
     "name": "Crescade",
     "url": "https://crescade.com"
   },
   "metadata": {
-    "description": "Evidence-led hook and retention systems for Claude Code and AI agents.",
-    "version": "1.0.0",
+    "description": "Write stronger hooks for posts, videos, ads, and landing pages.",
+    "version": "1.1.0",
     "repository": "https://github.com/napstergold/hookproof"
   },
   "plugins": [
     {
-      "name": "hookproof",
-      "description": "Mine evidence-backed angles, build diverse hooks, align multimodal promises, and test for qualified conversion.",
+      "name": "hook-writer",
+      "description": "Turn ideas and drafts into stronger, platform-native hooks without clickbait.",
       "source": "./"
     }
   ]

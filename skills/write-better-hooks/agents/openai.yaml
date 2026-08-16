@@ -1,0 +1,6 @@
+interface:
+  display_name: "Hook Writer"
+  short_description: "Write hooks people want to keep reading"
+  default_prompt: "Use $write-better-hooks to find the strongest angle and write platform-native hooks that attract the right audience without clickbait."
+policy:
+  allow_implicit_invocation: true

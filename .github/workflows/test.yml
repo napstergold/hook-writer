@@ -17,8 +17,8 @@ jobs:
         with:
           python-version: "3.12"
       - name: Run unit and structural tests
-        working-directory: skills/write-high-retention-social-content
+        working-directory: skills/write-better-hooks
         run: python -m unittest discover -s tests -v
       - name: Validate package links and structure
-        working-directory: skills/write-high-retention-social-content
+        working-directory: skills/write-better-hooks
         run: python scripts/validate_package.py .

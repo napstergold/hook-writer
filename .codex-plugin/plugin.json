@@ -1,7 +1,7 @@
 {
-  "name": "hookproof",
-  "version": "1.0.0",
-  "description": "Evidence-led hooks, retention systems, and qualified-conversion experiments for AI agents.",
+  "name": "hook-writer",
+  "version": "1.1.0",
+  "description": "Write stronger hooks for posts, videos, ads, and landing pages.",
   "author": {
     "name": "Crescade",
     "url": "https://crescade.com"
@@ -18,9 +18,9 @@
   ],
   "skills": "./skills/",
   "interface": {
-    "displayName": "HookProof",
-    "shortDescription": "Evidence-led hooks that repay the click.",
-    "longDescription": "Find stronger angles, build structurally different hooks, align every promise with proof, and learn from qualified actions instead of vanity metrics.",
+    "displayName": "Hook Writer",
+    "shortDescription": "Write hooks people want to keep reading.",
+    "longDescription": "Turn ideas, interviews, and rough drafts into stronger hooks for social posts, videos, ads, thumbnails, and landing pages—without clickbait.",
     "developerName": "Crescade",
     "category": "Marketing",
     "capabilities": [
@@ -30,9 +30,9 @@
     "websiteURL": "https://crescade.com/hooks",
     "brandColor": "#0B5E3B",
     "defaultPrompt": [
-      "Turn this source into three evidence-led hooks.",
-      "Audit this opening for promise drift and weak proof.",
-      "Build a hook experiment around qualified actions."
+      "Turn this source into five strong hooks and recommend the best one.",
+      "Improve this opening without using clickbait.",
+      "Rewrite this hook for LinkedIn, Reels, and a paid ad."
     ]
   }
 }

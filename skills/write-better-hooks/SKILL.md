@@ -1,12 +1,12 @@
 ---
-name: write-high-retention-social-content
-description: Build, rewrite, diagnose, package, and test high-retention social content across short-form video, long-form video, text posts, threads, carousels, thumbnails, first frames, static visuals, UGC, founder content, and paid social. Use when creating hooks, finding a stronger content angle, choosing what to reveal or withhold, aligning title-thumbnail-opening, sustaining retention, adapting one idea by platform, protecting factual integrity, matching the hook to the offer, or learning from content-performance data.
+name: write-better-hooks
+description: Write, rewrite, and test stronger hooks for social posts, short videos, YouTube, ads, carousels, thumbnails, landing pages, UGC, and founder content. Use when a user asks for hooks, openings, headlines, scroll-stoppers, stronger angles, better retention, platform-specific rewrites, title-thumbnail alignment, or help diagnosing why content attracts attention but not the right audience.
 ---
-# HookProof
+# Hook Writer
 
 ## Mission
 
-Create attention that remains useful after the click.
+Write hooks people want to keep reading—and make the content deliver what the hook promised.
 
 Treat every hook as the first link in a **promise chain**:
 

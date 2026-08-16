@@ -11,7 +11,7 @@ Contributions should make the skill more reliable on real marketing work. A new 
 5. Run the full local test suite.
 
 ```bash
-cd skills/write-high-retention-social-content
+cd skills/write-better-hooks
 python3 -m unittest discover -s tests -v
 python3 scripts/validate_package.py .
 ```
