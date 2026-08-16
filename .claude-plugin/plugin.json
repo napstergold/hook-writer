@@ -6,7 +6,7 @@
     "name": "Crescade"
   },
   "homepage": "https://crescade.com/hooks",
-  "repository": "https://github.com/napstergold/hookproof",
+  "repository": "https://github.com/napstergold/hook-writer",
   "license": "MIT",
   "skills": "./skills"
 }

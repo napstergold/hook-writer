@@ -4,7 +4,7 @@
   <p><strong>Write better hooks with Claude Code, Codex, and any agent that supports Agent Skills.</strong></p>
 
   <p>
-    <a href="https://github.com/napstergold/hookproof/actions/workflows/test.yml"><img src="https://github.com/napstergold/hookproof/actions/workflows/test.yml/badge.svg" alt="Tests" /></a>
+    <a href="https://github.com/napstergold/hook-writer/actions/workflows/test.yml"><img src="https://github.com/napstergold/hook-writer/actions/workflows/test.yml/badge.svg" alt="Tests" /></a>
     <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-0B5E3B.svg" alt="MIT License" /></a>
     <a href="https://agentskills.io"><img src="https://img.shields.io/badge/Agent%20Skills-compatible-85C093.svg" alt="Agent Skills compatible" /></a>
   </p>
@@ -35,21 +35,21 @@ The rewrite names the subject, shows the value, and creates a real reason to con
 ### Agent Skills CLI
 
 ```bash
-npx skills add napstergold/hookproof
+npx skills add napstergold/hook-writer
 ```
 
 ### Claude Code plugin
 
 ```text
-/plugin marketplace add napstergold/hookproof
+/plugin marketplace add napstergold/hook-writer
 /plugin install hook-writer
 ```
 
 ### Clone and copy
 
 ```bash
-git clone https://github.com/napstergold/hookproof.git
-cp -R hookproof/skills/write-better-hooks .agents/skills/
+git clone https://github.com/napstergold/hook-writer.git
+cp -R hook-writer/skills/write-better-hooks .agents/skills/
 ```
 
 ## Use it
