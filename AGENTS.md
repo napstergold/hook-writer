@@ -6,6 +6,7 @@ Hook Writer is a cross-agent marketing skill. Keep agent-specific syntax out of 
 
 - `skills/write-better-hooks/SKILL.md`: core workflow and routing
 - `references/`: format and method guidance loaded on demand
+- `references/field-guide/`: third-party MIT playbooks; keep the license, attribution, and trust notes
 - `scripts/`: deterministic Python tools with standard-library dependencies only
 - `assets/`: reusable briefs and schemas
 - `evals/`: behavioral cases and scoring rubric

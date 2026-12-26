@@ -1,7 +1,7 @@
 {
   "name": "hook-writer",
-  "version": "1.1.0",
-  "description": "Write stronger hooks for posts, videos, ads, and landing pages.",
+  "version": "1.2.0",
+  "description": "Write stronger hooks, scripts, and captions for posts, videos, ads, and landing pages.",
   "author": {
     "name": "Crescade",
     "url": "https://crescade.com"
@@ -20,7 +20,7 @@
   "interface": {
     "displayName": "Hook Writer",
     "shortDescription": "Write hooks people want to keep reading.",
-    "longDescription": "Turn ideas, interviews, and rough drafts into stronger hooks for social posts, videos, ads, thumbnails, and landing pages—without clickbait.",
+    "longDescription": "Turn ideas, interviews, and rough drafts into stronger hooks for social posts, videos, ads, thumbnails, and landing pages—without clickbait. Includes playbooks for Reels, TikTok, and Shorts.",
     "developerName": "Crescade",
     "category": "Marketing",
     "capabilities": [

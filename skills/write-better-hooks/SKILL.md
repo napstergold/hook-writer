@@ -1,6 +1,6 @@
 ---
 name: write-better-hooks
-description: Write, rewrite, and test stronger hooks for social posts, short videos, YouTube, ads, carousels, thumbnails, landing pages, UGC, and founder content. Use when a user asks for hooks, openings, headlines, scroll-stoppers, stronger angles, better retention, platform-specific rewrites, title-thumbnail alignment, or help diagnosing why content attracts attention but not the right audience.
+description: Write, rewrite, and test stronger hooks for social posts, short videos, YouTube, ads, carousels, thumbnails, landing pages, UGC, and founder content. Use when a user asks for hooks, openings, headlines, scroll-stoppers, stronger angles, better retention, platform-specific rewrites, title-thumbnail alignment, content ideas and pillars, captions and CTAs, Reels, TikTok, and Shorts playbooks, or help diagnosing why content flopped or attracted the wrong audience.
 ---
 # Hook Writer
 
@@ -159,6 +159,21 @@ Every sentence, shot, or slide must do at least one job:
 
 Re-hooks must change the information state: new evidence, higher stakes, a failed explanation, a demonstration, a meaningful exception, or a changed interpretation. Remove empty transitions such as “but it gets crazier” unless the accompanying beat itself adds information.
 
+For platform depth, open `references/field-guide/index.md` and load only the folder you need. It covers Reels, TikTok, Shorts, hook archetypes, ideation, captions, and CTAs. It holds practitioner heuristics, so verify its platform claims and never quote its numbers as fact.
+
+#### Line-by-line pass
+
+For short-form scripts, read `references/attention-principles.md` and check the draft from the top:
+
+- Each line gives the viewer a reason to hear the next. Fix the first line that does not before touching later ones.
+- The viewer, not a person on screen, holds the open question. Open the next question just before the current one closes, and pay every one.
+- The first useful or surprising fact is delivered early, not only promised.
+- Specificity sits in the object, sum, date, or decision. Name the audience only when the asset must filter.
+- The strongest likely doubt is answered where it appears, with a fact.
+- A line that is interesting but does not serve the promise goes out.
+
+If the script would still work with the subject swapped, it is a template. Return to the angle.
+
 ### 8. Humanize without weakening
 
 Read `references/integrity-and-voice.md`. When voice matching matters, build a compact profile from the user's samples or `assets/voice-profile-template.md`.
@@ -307,6 +322,8 @@ Reject or rewrite:
 - Integrity, claim handling, and humanization: `references/integrity-and-voice.md`
 - Measurement, experimentation, and performance memory: `references/measurement-and-learning.md`
 - Evidence hierarchy, limitations, and current official guidance: `references/evidence-base.md`
+- Line-by-line attention, open questions, and viewer doubts: `references/attention-principles.md`
+- Platform playbooks, hook archetypes, ideation, captions, and checklists: `references/field-guide/index.md`
 - Custom voice profiles: `assets/voice-profile-template.md`
 - Worked examples: `references/examples.md`
 - Behavioral evaluation cases and rubric: `evals/cases.jsonl`, `evals/rubric.md`
